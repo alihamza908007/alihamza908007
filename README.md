@@ -1,99 +1,154 @@
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Hamza%20Ali&fontSize=42&fontAlignY=35)
 
-# 👋 Hi, I'm Hamza Ali  
 
-🚀 **Software Developer | Frontend-Focused Full Stack Engineer**  
-📍 Islamabad, Pakistan  
-💼 Software Engineer at **Ali Square**
+\<h1 align="center">Hi, I'm Hamza Ali 👋\</h1>
 
----
+\<h3 align="center">Full-Stack Software Engineer | React · Next.js · TypeScript · Node.js\</h3>
 
-## 👨‍💻 About Me
+\<p align="center">
+&#x20; Building performant web applications, scalable architectures, and meaningful digital products.
+\</p>
 
-I am a passionate **software developer with strong frontend expertise and full-stack experience**, focused on building **scalable, high-performance, and user-centric web applications**.  
-
-I enjoy working with modern JavaScript frameworks, designing clean UI systems, and integrating APIs and databases to deliver complete digital products.
-
-- 💻 Specialized in React and Next.js ecosystems  
-- 🎨 Strong focus on UI/UX, performance, and clean architecture  
-- ⚙️ Experienced in API integration and database-driven applications  
-- 📈 Constantly improving scalability, code quality, and developer experience  
-- 🌍 Open to global opportunities and remote roles  
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/hamza-ali-885b833a5/](https://www.linkedin.com/in/hamza-ali-885b833a5/)">LinkedIn\</a> ·
+&#x20; \<a href="mailto\:alihamza908007\@gmail.com">Email\</a> ·
+&#x20; \<a href="[https://github.com/alik](https://github.com/alik)">GitHub\</a>
+\</p>
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## About Me
 
-### ⚛️ Frontend Development
-- **React.js** (Hooks, Functional Components, Performance Optimization)  
-- **Next.js** (SSR, SSG, App Router, SEO Optimization)  
-- **JavaScript (ES6+) & TypeScript Basics**  
-- **HTML5, CSS3, Responsive Design**  
-- **Tailwind CSS** (Utility-first styling, design systems)  
-- **ShadCN UI** (Modern component systems)  
-- **Ant Design (AntD)** (Enterprise UI frameworks)  
-- **TanStack Query & TanStack Table** (Data fetching, caching, tables)  
-- **Zustand** (State management)  
-- **Zod** (Schema validation and type-safe forms)  
+I'm a Software Engineer with **6+ years of experience** building modern web applications, delivering product features, and engineering maintainable application architectures.
 
----
+My core expertise lies in the React and Next.js ecosystem, with hands-on full-stack experience spanning Node.js, Express, REST APIs, authentication, databases, and real-time application development.
 
-### 🧩 Backend, APIs & Databases
-- **RESTful API Integration**  
-- **PostgreSQL** (Relational databases, queries, schema design)  
-- **MongoDB** (NoSQL databases, collections, aggregations)  
-- **Prisma ORM** (Database modeling & migrations)  
+I enjoy understanding systems beyond the UI — how APIs are designed, how data flows, how applications communicate, and how software can be engineered to remain reliable as it grows.
 
----
+- ⚛️ Strong expertise in React, Next.js, JavaScript and TypeScript.
+- ⚙️ Building backend applications and REST APIs with Node.js and Express.
+- 🗄️ Working with PostgreSQL, MongoDB, MySQL, Redis and Prisma.
+- 🏗️ Interested in system design, application architecture and scalability.
+- 🔄 Experience with real-time applications, WebSockets and MQTT.
+- 🚀 Focused on performance, maintainability and engineering quality.
+- 🌍 Open to remote opportunities and interesting engineering challenges.
 
-### 🧰 Tools & Development Workflow
-- Git & GitHub (Version control, branching, collaboration)  
-- VS Code & Developer Tools  
-- Chrome DevTools, Performance Profiling  
-- UI/UX Design Inspiration (Dribbble)  
-- Agile & Team Collaboration Practices  
+## Tech Stack
 
----
+### Frontend Engineering
 
-## 💼 Professional Experience
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind)" />
+\</p>
 
-### **Software Engineer — Ali Square (Islamabad)**  
-- Developing modern web applications using **React and Next.js**  
-- Building reusable UI components with **Tailwind, ShadCN, and AntD**  
-- Managing client-side state using **Zustand and TanStack Query**  
-- Integrating **REST APIs** with PostgreSQL and MongoDB databases  
-- Improving UI performance, accessibility, and maintainability  
-- Collaborating with designers and backend teams to deliver scalable solutions  
+- React, Next.js, App Router, SSR and SSG
+- TypeScript and modern JavaScript
+- Tailwind CSS, Shadcn/UI and Ant Design
+- Zustand and TanStack Query
+- Zod, responsive interfaces and accessibility
 
----
+### Backend & API Development
 
-## 🎯 What I’m Passionate About
-- Building scalable frontend architectures  
-- Creating fast, responsive, and accessible UIs  
-- Developer tooling and productivity improvements  
-- Clean code, design systems, and component libraries  
-- Learning backend systems and distributed architectures  
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+\</p>
 
----
+- Node.js and Express.js
+- REST API development and integration
+- Middleware, authentication and authorization
+- API architecture and backend application development
+- Real-time communication and event-driven integrations
 
-## 📫 Contact & Links
+### Databases & Data Management
 
-- 📧 **Email:** alihamza908007@gmail.com  
-- 💼 **LinkedIn:** https://www.linkedin.com/in/hamza-ali-885b833a5/  
-- 🌐 **Portfolio:** *(Add when available)*  
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma)" />
+\</p>
 
----
+- PostgreSQL, MongoDB and MySQL
+- Redis
+- Prisma ORM and Drizzle ORM
+- Database modelling and query management
 
-## 📊 GitHub Stats
+### Engineering & Tools
 
-![Hamza's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker](https://skillicons.dev/icons?i=git,github,vscode,docker)" />
+\</p>
 
----
+- Git and GitHub
+- Chrome DevTools and performance profiling
+- Application architecture and modular development
+- Performance optimization and Core Web Vitals
+- CI/CD and collaborative development workflows
 
-## 👀 Profile Views
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&style=for-the-badge)
+## Selected Work
 
----
+### BrainBash.me — Interactive EdTech Platform
 
-⭐ **Feel free to explore my repositories, collaborate, or reach out for opportunities!**
+A full-stack educational platform featuring interactive learning experiences and administrative workflows.
+
+- Contributed across the student-facing application and administrative dashboard.
+- Worked on backend APIs, authentication, database workflows and application integrations.
+- Developed real-time learning experiences using MQTT.
+- Worked on AI-assisted quiz generation, quiz management, QR scanning and data exports.
+
+**Technologies:** Next.js, React, TypeScript, Node.js, MQTT, JWT, Zustand, Ant Design.
+
+### Real-Time Collaborative Workspace
+
+- Built interactive collaborative experiences with real-time synchronization.
+- Implemented WebSocket communication, optimistic updates and state management.
+- Focused on responsive interactions and rendering performance.
+
+**Technologies:** Next.js, TypeScript, WebSockets, Zustand, Tailwind CSS.
+
+### Enterprise RBAC Administration
+
+- Developed role-based access control and protected application workflows.
+- Implemented schema validation and server-side data filtering.
+- Optimized large data tables through virtualization.
+
+**Technologies:** Next.js, TypeScript, Zod, Prisma, PostgreSQL.
+
+## Professional Experience
+
+**Software Engineer — Ali Square**
+
+- Building and maintaining modern web applications using React and Next.js.
+- Engineering reusable UI systems and scalable frontend architecture.
+- Integrating REST APIs and database-driven application workflows.
+- Improving application performance, accessibility and maintainability.
+- Collaborating with engineering teams to deliver production-ready features.
+
+**Frontend Lead / Full-Stack Consultant — North American Clients**
+
+- Delivered web applications for early-stage products and businesses.
+- Integrated third-party services, APIs and payment workflows.
+- Worked across application interfaces, integrations and product functionality.
+- Focused on performance, usability and maintainable software delivery.
+
+## Currently Exploring
+
+- Advanced Node.js and backend engineering.
+- System design and distributed application architecture.
+- Database performance, caching and scalability.
+- Background processing, queues and event-driven systems.
+- Building reliable, production-ready full-stack applications.
+
+## GitHub Activity
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+## Let's Connect
+
+I'm always interested in collaborating on meaningful products, discussing engineering challenges, and exploring new opportunities.
+
+- **Email:** [alihamza908007@gmail.com](mailto\:alihamza908007@gmail.com)
+- **LinkedIn:** [https://www.linkedin.com/in/hamza-ali-885b833a5/](https://www.linkedin.com/in/hamza-ali-885b833a5/)
+- **GitHub:** [https://github.com/alik](https://github.com/alik)
+
+\<p align="center">
+&#x20; \<i>Building better software, one thoughtful engineering decision at a time.\</i>
+\</p>
